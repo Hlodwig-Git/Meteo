@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <!-- Force le rafraîchissement automatique de la page toutes les heures (3600 secondes) -->
+    <meta http-equiv="refresh" content="3600">
+    <title>Météo Liseuse</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        img {
+            /* Adapte l'image à la taille de l'écran de la liseuse */
+            max-width: 95%;
+            max-height: 95%;
+            object-fit: contain;
+            /* Filtre pour inverser les couleurs si l'image de wttr.in arrive sur fond noir */
+            filter: invert(0); 
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Remplacez "Laval" par le nom de votre ville dans l'URL ci-dessous -->
+    <!-- L'option qm force le format minimaliste adapté aux liseuses -->
+    <img src="https://wttr.in" alt="Météo en cours de chargement...">
+
+</body>
+</html>
